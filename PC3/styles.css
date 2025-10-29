@@ -1,4 +1,3 @@
-/* Banner styles */
 .banner {
     width: 100%;
     height: 300px;
@@ -10,7 +9,7 @@
     overflow: hidden;
 }
 
-/* Logo styles - simulated as a play button icon */
+
 .logo {
     width: 100px;
     height: 100px;
@@ -18,21 +17,17 @@
     border-radius: 50%;
     position: relative;
     cursor: pointer;
-    /* Initial transform for 3D effect */
+    
     -webkit-transform: scale(0) rotateY(0deg);
     -moz-transform: scale(0) rotateY(0deg);
     transform: scale(0) rotateY(0deg);
-    /* Animation on load */
-    -webkit-animation: loadAnimation 3s ease-in-out forwards;
-    -moz-animation: loadAnimation 3s ease-in-out forwards;
-    animation: loadAnimation 3s ease-in-out forwards;
-    /* Continuous floating animation */
-    -webkit-animation: loadAnimation 3s ease-in-out forwards, float 2s ease-in-out infinite;
-    -moz-animation: loadAnimation 3s ease-in-out forwards, float 2s ease-in-out infinite;
-    animation: loadAnimation 3s ease-in-out forwards, float 2s ease-in-out infinite;
+    
+    -webkit-animation: loadAnimation 3s ease-in-out forwards, float 2s ease-in-out infinite 3s;
+    -moz-animation: loadAnimation 3s ease-in-out forwards, float 2s ease-in-out infinite 3s;
+    animation: loadAnimation 3s ease-in-out forwards, float 2s ease-in-out infinite 3s;
 }
 
-/* Play button triangle inside logo */
+
 .logo::before {
     content: '';
     position: absolute;
@@ -46,7 +41,7 @@
     border-bottom: 10px solid transparent;
 }
 
-/* Keyframes for load animation: grow and rotate 360° in 3s */
+
 @-webkit-keyframes loadAnimation {
     0% {
         -webkit-transform: scale(0) rotateY(0deg);
@@ -72,7 +67,7 @@
     }
 }
 
-/* Keyframes for floating effect: vertical movement */
+
 @-webkit-keyframes float {
     0%, 100% {
         -webkit-transform: translateY(0);
@@ -98,15 +93,15 @@
     }
 }
 
-/* Hover transition: change bg, shadow, increase size */
+
 .logo:hover {
     background-color: #f0f0f0;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
-    /* Transition for smooth change */
+    
     -webkit-transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
     -moz-transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
     transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
-    /* Slight scale increase on hover */
+   
     -webkit-transform: scale(1.1);
     -moz-transform: scale(1.1);
     transform: scale(1.1);
